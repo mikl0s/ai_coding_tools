@@ -95,6 +95,7 @@ To complete a project efficiently:
 - **🏷️ Versioning:** Tag each completed story for easy rollback and historical reference.  
 - **✅ Testing:** Regularly run the [fix-codebase.md](https://github.com/mikl0s/ai_coding_tools/blob/main/docs/fix-codebase.md) to ensure the entire codebase remains stable and pass all tests.  
 - **🤝 Collaboration:** Share the project plan and outputs with your team for transparency and alignment.
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. ReMynd Teams gives teams weekly reports on replaceable busywork and workflows; stored on your computer by default.
 
 ---
 
